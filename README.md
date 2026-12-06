@@ -1,11 +1,21 @@
 # kubectl Cheat Sheet
 
-- [`create`](#create-command)
-- [`edit`](#edit-command)
-- [`get`](#get-command)
-- [`describe`](#describe-command)
-- [`delete`](#delete-command)
-- [`config`](#config-command)
+```bash
+kubectl api-resources # Lists all API resources available in the cluster --namespaced=true|false
+```
+
+- [kubectl Cheat Sheet](#kubectl-cheat-sheet)
+  - [Create Command](#create-command)
+  - [Edit Command](#edit-command)
+  - [Get Command](#get-command)
+  - [Describe Command](#describe-command)
+  - [Delete Command](#delete-command)
+  - [Config Command](#config-command)
+  - [Other Commands](#other-commands)
+    - [Common Flags](#common-flags)
+    - [Create Definition Files](#create-definition-files)
+    - [Alias](#alias)
+  - [Additional Resources](#additional-resources)
 
 ## Create Command
 
@@ -145,6 +155,6 @@ alias kt="k taint"
 alias ktop="k top"
 ```
 
-### Additional Resources
+## Additional Resources
 
 - [SetUp K8s Cluster](./ClusterSetUp.md)
