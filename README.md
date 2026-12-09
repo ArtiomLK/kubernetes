@@ -1,11 +1,32 @@
 # kubectl Cheat Sheet
 
-- [`create`](#create-command)
-- [`edit`](#edit-command)
-- [`get`](#get-command)
-- [`describe`](#describe-command)
-- [`delete`](#delete-command)
-- [`config`](#config-command)
+```bash
+# Lists all API resources available in the cluster w short names
+kubectl api-resources
+  kubectl api-resources --namespaced=true
+
+# Provides detailed info about resource
+kubectl explain limits --recursive
+  kubectl explain limits.spec --recursive # for spec details
+  kubectl explain deployment --recursive | grep -i -B 50 revision # Search for revision tree in deployment details
+
+# Discover the resources subcommand.
+kubectl set -h
+  kubectl set resources -h # Learn how to set resource requests and limits for pods
+```
+
+- [kubectl Cheat Sheet](#kubectl-cheat-sheet)
+  - [Create Command](#create-command)
+  - [Edit Command](#edit-command)
+  - [Get Command](#get-command)
+  - [Describe Command](#describe-command)
+  - [Delete Command](#delete-command)
+  - [Config Command](#config-command)
+  - [Other Commands](#other-commands)
+    - [Common Flags](#common-flags)
+    - [Create Definition Files](#create-definition-files)
+    - [Alias](#alias)
+  - [Additional Resources](#additional-resources)
 
 ## Create Command
 
@@ -145,6 +166,6 @@ alias kt="k taint"
 alias ktop="k top"
 ```
 
-### Additional Resources
+## Additional Resources
 
 - [SetUp K8s Cluster](./ClusterSetUp.md)
