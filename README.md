@@ -1,9 +1,18 @@
 # kubectl Cheat Sheet
 
 ```bash
-kubectl api-resources # Lists all API resources available in the cluster --namespaced=true|false
-kubectl explain limits --recursive # Provides detailed info about resource, k explain limits.spec --recursive for spec details
-kubectl set -h # Discover the resources subcommand. kubectl set resources -h # Learn how to set resource requests and limits for pods
+# Lists all API resources available in the cluster w short names
+kubectl api-resources
+  kubectl api-resources --namespaced=true
+
+# Provides detailed info about resource
+kubectl explain limits --recursive
+  kubectl explain limits.spec --recursive # for spec details
+  kubectl explain deployment --recursive | grep -i -B 50 revision # Search for revision tree in deployment details
+
+# Discover the resources subcommand.
+kubectl set -h
+  kubectl set resources -h # Learn how to set resource requests and limits for pods
 ```
 
 - [kubectl Cheat Sheet](#kubectl-cheat-sheet)
