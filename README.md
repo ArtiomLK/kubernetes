@@ -2,6 +2,8 @@
 
 ```bash
 kubectl api-resources # Lists all API resources available in the cluster --namespaced=true|false
+kubectl explain limits --recursive # Provides detailed info about resource, k explain limits.spec --recursive for spec details
+kubectl set -h # Discover the resources subcommand. kubectl set resources -h # Learn how to set resource requests and limits for pods
 ```
 
 - [kubectl Cheat Sheet](#kubectl-cheat-sheet)
